@@ -1,10 +1,8 @@
 # PDF Password Remover
 
+**[Try the live browser demo](https://hafzalbz.github.io/pdf-password-remover/)**
+
 Decrypt password-protected PDFs locally in the browser using QPDF compiled to WebAssembly. The PDF and password are processed in a disposable Web Worker and are not uploaded.
-
-## Try the live demo first
-
-**[Open the PDF Password Remover demo →](https://hafzalbz.github.io/pdf-password-remover/)**
 
 Try the complete workflow in your browser before integrating the npm package.
 The selected PDF and password stay on your device: the demo has no upload or
@@ -108,9 +106,6 @@ build stops before compilation if any source hash does not match.
 Open <http://localhost:8080>, choose a password-protected PDF, enter its
 password, and download the decrypted result.
 
-The hosted version is available at
-[hafzalbz.github.io/pdf-password-remover](https://hafzalbz.github.io/pdf-password-remover/).
-
 ## Browser and server requirements
 
 - WebAssembly and module-worker support
@@ -150,11 +145,11 @@ their license and notice files when distributing the generated WebAssembly.
 | Node.js | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-node) | [npm](https://www.npmjs.com/package/pdf-password-remover-node) |
 | Python | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-python) | [PyPI](https://pypi.org/project/hafzalbz-pdf-password-remover/) |
 | Rust | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-rust) | [crates.io](https://crates.io/crates/pdf-password-remover) |
-| Go | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-go) | [pkg.go.dev](https://pkg.go.dev/github.com/HafzalBZ/pdf-password-remover-go@v0.1.0) |
-| C# | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-csharp) | [NuGet](https://www.nuget.org/packages/HafzalBZ.PdfPasswordRemover/0.1.0) |
-| Java | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-java) | Pending |
+| Go | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-go) | [pkg.go.dev](https://pkg.go.dev/github.com/HafzalBZ/pdf-password-remover-go) |
+| C# | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-csharp) | [NuGet](https://www.nuget.org/packages/HafzalBZ.PdfPasswordRemover) |
+| Java | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-java) | Maven Central publication pending |
 | Swift | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-swift) | [Swift Package Manager (v0.1.0)](https://github.com/HafzalBZ/pdf-password-remover-swift/tree/v0.1.0) |
-| Kotlin | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-kotlin) | Pending |
+| Kotlin | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-kotlin) | Maven Central publication pending |
 | PHP | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-php) | [Packagist](https://packagist.org/packages/hafzalbz/pdf-password-remover) |
 | Ruby | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-ruby) | [RubyGems](https://rubygems.org/gems/pdf-password-remover) |
 | Dart | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-dart) | [pub.dev](https://pub.dev/packages/pdf_password_remover) |
