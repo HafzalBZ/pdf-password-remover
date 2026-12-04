@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Highlight the browser demo and update the cross-language package links.
+
 ## 0.2.1
 
 - Make the hosted browser demo prominent in the npm and GitHub README.
