@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pdfpasswordremove.hafzalx.com/sitemap.xml

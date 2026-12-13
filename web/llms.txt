@@ -1,0 +1,12 @@
+# PDF Password Remover
+
+> Free browser tool that uses a known PDF password to create a downloadable, unencrypted copy. The original file is unchanged.
+
+Users select a protected PDF, enter its current password, and choose “Remove password and download.” The tool requires the existing password and does not recover unknown passwords. Use only on documents you own or have permission to modify.
+
+QPDF runs as WebAssembly in a browser worker. The PDF and password are processed on the device and never uploaded. The tool does not log or store passwords. The unlocked download is unencrypted and should be handled accordingly.
+
+## References
+
+- [Live browser tool](https://pdfpasswordremove.hafzalx.com/): The public interface and common questions.
+- [Source and JavaScript package documentation](https://github.com/HafzalBZ/pdf-password-remover): Implementation, package usage, and project documentation.
